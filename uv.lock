@@ -8,7 +8,8 @@ resolution-markers = [
     "python_full_version == '3.10.*'",
     "python_full_version < '3.10'",
 ]
-
+ 
+ 
 [[package]]
 name = "alembic"
 version = "1.16.5"

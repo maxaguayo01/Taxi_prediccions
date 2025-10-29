@@ -11,3 +11,4 @@ dependencies = [
     "optuna>=4.5.0",
     "xgboost>=2.1.4",
 ]
+
